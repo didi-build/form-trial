@@ -1,7 +1,5 @@
 # How it works
 
-**Status:** Approved spec for Form Trial landing page section
-
 ## Purpose
 
 Under the landing page's main heading, add a section titled "How it works" with three short numbered steps that describe what the project is for. Uses the page's existing styles and components. Must read well on a phone with no sideways scrolling, and on a desktop screen.
@@ -21,38 +19,23 @@ The three steps are:
 ### Phone (mobile-first)
 
 - Vertical stacking of steps
-- Each step shows its number, title, and description in a column
+- Each step shows its number, title, and description
 - No horizontal scrolling
-- Generous spacing between steps
 
 ### Desktop
 
 - Steps arranged horizontally in a row
 - Each step maintains its number, title, and description
-- Equal width columns for each step
 
 ## Reused styles and components
 
-- Font family: system-ui, sans-serif (from landing page)
-- Color scheme: native light/dark mode (from landing page)
-- Line height: 1.5 (from landing page)
-- Spacing units: rem based measurements (from landing page)
+- Font family: system-ui, sans-serif
+- Color scheme: native light/dark mode
+- Line height: 1.5
+- Spacing units: rem based measurements
 - No new visual language - follows existing heading and paragraph styles
 
 ## Technical notes
 
 - No backend or /api changes required
 - No other sections changed
-- Uses semantic HTML elements (section, h2, h3, ol, li)
-- Fully responsive with CSS media queries
-- Accessible with proper heading hierarchy
-
-## QA checklist
-
-- [x] Section appears below the main heading on the landing page
-- [x] Three steps display with correct copy
-- [x] Mobile layout stacks vertically with no horizontal scrolling
-- [x] Desktop layout arranges steps horizontally
-- [x] No new components or visual language introduced
-- [x] Follows existing spacing and typography
-- [x] Works in both light and dark mode
