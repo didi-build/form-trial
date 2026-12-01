@@ -7,9 +7,9 @@ Under the landing page's main heading, add a section titled "How it works" with 
 ## Component
 
 - `how-it-works`: A section with a title and three numbered steps explaining the service
-  - Located at: `components/how-it-works/HowItWorks.tsx`
+  - Component file: `components/how-it-works/HowItWorks.tsx`
   - Gallery entry: `components/how-it-works/how-it-works.gallery.ts`
-  - Styles: `components/how-it-works/HowItWorks.css`
+  - Styles file: `components/how-it-works/HowItWorks.css`
 
 ## Copy
 
@@ -25,14 +25,14 @@ The three steps are:
 
 ### Phone (mobile-first)
 
-- Vertical stacking of steps (using flex-direction: column)
+- Vertical stacking of steps using flex-direction: column
 - Each step shows its number, title, and description
 - No horizontal scrolling
 - Breakpoint: 0px to 767px
 
 ### Desktop
 
-- Steps arranged horizontally in a row (using flex-direction: row)
+- Steps arranged horizontally in a row using flex-direction: row
 - Each step maintains its number, title, and description
 - Breakpoint: 768px and above
 
@@ -40,18 +40,17 @@ The three steps are:
 
 - Component: `HowItWorks` from `components/how-it-works/HowItWorks.tsx`
 - Styles: `HowItWorks.css` from `components/how-it-works/HowItWorks.css`
-- Reuses existing heading styles from `components/example-button/ExampleButton.css` for font sizing consistency
-- Reuses existing button spacing patterns from `components/example-button/ExampleButton.css` for consistent spacing
-- Font family: system-ui, sans-serif (from CSS root in both components)
-- Color scheme: native light/dark mode (from CSS prefers-color-scheme in both components)
-- Line height: 1.5 (from CSS root in both components)
-- Spacing units: rem based measurements (margin: 2rem in CSS in both components)
+- Reuses existing typography from `components/example-button/ExampleButton.css` for font sizing consistency
+- Reuses existing spacing patterns from `components/example-button/ExampleButton.css` for consistent margins and gaps
+- Font family: system-ui, sans-serif (from CSS :root in components/how-it-works/HowItWorks.css)
+- Color scheme: native light/dark mode (from CSS prefers-color-scheme in components/how-it-works/HowItWorks.css)
+- Line height: 1.5 (from CSS :root in components/how-it-works/HowItWorks.css)
+- Spacing units: rem based measurements (margin: 2rem in CSS in components/how-it-works/HowItWorks.css)
 - No new visual language - follows existing heading and paragraph styles
 
 ## Technical notes
 
-- No backend or /api changes required; all changes are in design/gallery/how-it-works/spec.md only
-- No other sections changed
+No backend or /api changes required; all changes are in design/gallery/how-it-works/spec.md only.
 
 ## Static Section Properties
 
