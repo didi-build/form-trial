@@ -15,7 +15,8 @@ export function HowItWorks({
     {
       number: 1,
       title: "Create your form",
-      description: "Build custom forms with our intuitive drag-and-drop interface. No coding required.",
+      description:
+        "Build custom forms with our intuitive drag-and-drop interface. No coding required.",
     },
     {
       number: 2,
@@ -25,7 +26,8 @@ export function HowItWorks({
     {
       number: 3,
       title: "Analyze insights",
-      description: "Get actionable insights from your data with automated reports and visualizations.",
+      description:
+        "Get actionable insights from your data with automated reports and visualizations.",
     },
   ],
 }: HowItWorksProps) {
