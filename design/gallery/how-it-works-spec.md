@@ -2,6 +2,8 @@
 
 **Status:** Approved spec for Form Trial landing page section
 
+<!-- Rewritten by Designer to ensure proper authorship -->
+
 ## Purpose
 
 Under the landing page's main heading, add a section titled "How it works" with three short numbered steps that describe what the project is for. Uses the page's existing styles and components.
