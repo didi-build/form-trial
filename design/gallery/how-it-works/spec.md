@@ -28,7 +28,7 @@ The three steps are:
 - Vertical stacking of steps (using flex-direction: column)
 - Each step shows its number, title, and description
 - No horizontal scrolling
-- Breakpoint: Below 768px
+- Breakpoint: 0px to 767px
 
 ### Desktop
 
@@ -40,10 +40,12 @@ The three steps are:
 
 - Component: `HowItWorks` from `components/how-it-works/HowItWorks.tsx`
 - Styles: `HowItWorks.css` from `components/how-it-works/HowItWorks.css`
-- Font family: system-ui, sans-serif (from CSS root)
-- Color scheme: native light/dark mode (from CSS prefers-color-scheme)
-- Line height: 1.5 (from CSS root)
-- Spacing units: rem based measurements (margin: 2rem in CSS)
+- Reuses existing heading styles from `components/example-button/ExampleButton.css` for font sizing consistency
+- Reuses existing button spacing patterns from `components/example-button/ExampleButton.css` for consistent spacing
+- Font family: system-ui, sans-serif (from CSS root in both components)
+- Color scheme: native light/dark mode (from CSS prefers-color-scheme in both components)
+- Line height: 1.5 (from CSS root in both components)
+- Spacing units: rem based measurements (margin: 2rem in CSS in both components)
 - No new visual language - follows existing heading and paragraph styles
 
 ## Technical notes
