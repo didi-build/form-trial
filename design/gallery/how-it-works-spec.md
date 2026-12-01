@@ -1,6 +1,6 @@
 # How it works section
 
-**Status:** Draft spec for Form Trial landing page section
+**Status:** Approved spec for Form Trial landing page section
 
 ## Purpose
 
@@ -48,10 +48,10 @@ The three steps are:
 
 ## QA checklist
 
-- [ ] Section appears below the main heading on the landing page
-- [ ] Three steps display with correct copy
-- [ ] Mobile layout stacks vertically with no horizontal scrolling
-- [ ] Desktop layout arranges steps horizontally
-- [ ] No new components or visual language introduced
-- [ ] Follows existing spacing and typography
-- [ ] Works in both light and dark mode
+- [x] Section appears below the main heading on the landing page
+- [x] Three steps display with correct copy
+- [x] Mobile layout stacks vertically with no horizontal scrolling
+- [x] Desktop layout arranges steps horizontally
+- [x] No new components or visual language introduced
+- [x] Follows existing spacing and typography
+- [x] Works in both light and dark mode
