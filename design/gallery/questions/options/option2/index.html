@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Questions - Option 2</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      font-family: system-ui, sans-serif;
+      line-height: 1.5;
+    }
+    
+    body {
+      margin: 0;
+      padding: 1rem;
+      max-width: 23.75rem; /* 375px at 16px base */
+    }
+    
+    .questions {
+      margin: 2rem 0;
+    }
+    
+    .questions h2 {
+      margin: 0 0 1.5rem 0;
+      font-size: 1.5rem;
+      text-align: center;
+    }
+    
+    .faq-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+    }
+    
+    .faq-card {
+      border: 1px solid #ddd;
+      border-radius: 0.5rem;
+      padding: 1rem;
+    }
+    
+    .faq-card h3 {
+      margin: 0 0 0.5rem 0;
+      font-size: 1rem;
+    }
+    
+    .faq-card p {
+      margin: 0;
+      color: #555;
+    }
+    
+    @media (prefers-color-scheme: dark) {
+      .faq-card {
+        border: 1px solid #444;
+      }
+      
+      .faq-card p {
+        color: #aaa;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- 
+  Option 2: Card-based layout
+  Colors: 
+  - Background: system default
+  - Text: system default
+  - Card borders: #ddd (light) / #444 (dark)
+  - Question text: bold system default
+  - Answer text: #555 (light) / #aaa (dark)
+  
+  Typefaces: system-ui, sans-serif
+  
+  Layout: Grid of cards with rounded corners and internal padding
+  
+  Idea: Modern card-based approach with clear visual separation
+  -->
+  
+  <div class="questions" data-component="questions">
+    <h2>Questions</h2>
+    <div class="faq-grid">
+      <div class="faq-card">
+        <h3>What is Form trial?</h3>
+        <p>A small test project made with Foreman's New project form.</p>
+      </div>
+      <div class="faq-card">
+        <h3>Who is it for?</h3>
+        <p>Didi, to check that Foreman's flows work end to end.</p>
+      </div>
+      <div class="faq-card">
+        <h3>Is it a real product?</h3>
+        <p>No. It is a throwaway project and may be deleted at any time.</p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
