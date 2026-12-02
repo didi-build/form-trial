@@ -1,12 +1,15 @@
 # Questions Section Specification
 
 ## Purpose
+
 To provide clear, concise answers to common questions about the Form trial project in an accessible, mobile-first design.
 
 ## Component Overview
+
 The "questions" component displays a set of frequently asked questions with their answers in a structured format suitable for the landing page.
 
 ## Approved Option Details
+
 - **Option**: Card-based layout (option2)
 - **Structure**: Grid of cards with individual question/answer pairs
 - **Headings**: Each question is a proper H3 heading for semantic structure
@@ -15,16 +18,18 @@ The "questions" component displays a set of frequently asked questions with thei
 
 ## Components
 
-| Component | Variants | Status | States | Properties |
-|-----------|----------|--------|--------|------------|
-| questions | default | new | default, hover, focus | Contains h2 heading "Questions" and faq-grid container |
+| Component | Variants | Status | States                | Properties                                             |
+| --------- | -------- | ------ | --------------------- | ------------------------------------------------------ |
+| questions | default  | new    | default, hover, focus | Contains h2 heading "Questions" and faq-grid container |
 
 ### FAQ Grid
-| Component | Variants | Status | States | Properties |
-|-----------|----------|--------|--------|------------|
-| faq-card | default | new | default, hover, focus | Contains h3 question heading and p answer text |
+
+| Component | Variants | Status | States                | Properties                                     |
+| --------- | -------- | ------ | --------------------- | ---------------------------------------------- |
+| faq-card  | default  | new    | default, hover, focus | Contains h3 question heading and p answer text |
 
 ## Copy
+
 - Heading: "Questions"
 - Question 1: "What is Form trial?"
 - Answer 1: "A small test project made with Foreman's New project form."
@@ -34,6 +39,7 @@ The "questions" component displays a set of frequently asked questions with thei
 - Answer 3: "No. It is a throwaway project and may be deleted at any time."
 
 ## Design Decisions
+
 1. Each question is implemented as a proper H3 heading for semantic structure and accessibility
 2. Cards provide clear visual separation of each question/answer pair
 3. Color scheme uses system defaults with CSS variables for maintainability
@@ -45,6 +51,7 @@ The "questions" component displays a set of frequently asked questions with thei
 9. Screen reader compatible with semantic HTML structure
 
 ## Accessibility Features
+
 - Semantic HTML structure with proper heading hierarchy
 - Sufficient color contrast in both light and dark modes
 - Keyboard navigable components
