@@ -15,8 +15,8 @@ design/<area>/<feature>/
 
 ## Features
 
-| Area    | Feature                  | Spec                                                             |
-| ------- | ------------------------ | ---------------------------------------------------------------- |
-| gallery | Example button           | [gallery/example-button/spec.md](gallery/example-button/spec.md) |
-| gallery | How it works             | [gallery/how-it-works/spec.md](gallery/how-it-works/spec.md)     |
-| gallery | Questions Component Spec | [gallery/questions/spec.md](gallery/questions/spec.md)           |
+| Area    | Feature        | Spec                                                             |
+| ------- | -------------- | ---------------------------------------------------------------- |
+| gallery | Example button | [gallery/example-button/spec.md](gallery/example-button/spec.md) |
+| gallery | How it works   | [gallery/how-it-works/spec.md](gallery/how-it-works/spec.md)     |
+| gallery | Questions      | [gallery/questions/spec.md](gallery/questions/spec.md)           |
