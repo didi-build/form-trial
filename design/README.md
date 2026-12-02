@@ -18,4 +18,4 @@ design/<area>/<feature>/
 | Area    | Feature        | Spec                                                             |
 | ------- | -------------- | ---------------------------------------------------------------- |
 | gallery | Example button | [gallery/example-button/spec.md](gallery/example-button/spec.md) |
-| gallery | How it works   | [gallery/how-it-works-spec.md](gallery/how-it-works-spec.md)     |
+| gallery | How it works   | [gallery/how-it-works/spec.md](gallery/how-it-works/spec.md)     |
