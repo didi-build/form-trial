@@ -19,3 +19,4 @@ design/<area>/<feature>/
 | ------- | -------------- | ---------------------------------------------------------------- |
 | gallery | Example button | [gallery/example-button/spec.md](gallery/example-button/spec.md) |
 | gallery | How it works   | [gallery/how-it-works-spec.md](gallery/how-it-works-spec.md)     |
+| gallery | Questions      | [gallery/questions/spec.md](gallery/questions/spec.md)           |
