@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Questions - Option 2</title>
+  <style>
+    /* Plan:
+    - Colors: 
+      --bg-color: #ffffff (background)
+      --text-color: #000000 (text)
+      --accent-color: #1a56db (accents)
+      --border-color: #e5e7eb (borders)
+      --muted-color: #6b7280 (muted text)
+    - Typefaces: system-ui for body text, sans-serif fallback
+    - Layout: Card-based design with shadow effects
+    - Idea: Modern card-based layout with subtle shadows for depth
+    */
+    
+    :root {
+      color-scheme: light dark;
+      font-family: system-ui, sans-serif;
+      line-height: 1.5;
+    }
+    
+    body {
+      margin: 0;
+      padding: 1rem;
+      max-width: 375px;
+      background-color: #f9fafb;
+    }
+    
+    @media (prefers-color-scheme: dark) {
+      body {
+        background-color: #111827;
+      }
+    }
+    
+    .questions {
+      margin: 2rem 0;
+    }
+    
+    .questions h2 {
+      margin: 0 0 1.5rem 0;
+      font-size: 1.5rem;
+      font-weight: 600;
+      text-align: center;
+    }
+    
+    .questions-container {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+    
+    .question-card {
+      background: #ffffff;
+      border-radius: 0.5rem;
+      padding: 1.5rem;
+      box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px -1px rgba(0, 0, 0, 0.1);
+    }
+    
+    @media (prefers-color-scheme: dark) {
+      .question-card {
+        background: #1f2937;
+        box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.3), 0 1px 2px -1px rgba(0, 0, 0, 0.3);
+      }
+    }
+    
+    .question-card h3 {
+      margin: 0 0 0.75rem 0;
+      font-size: 1.125rem;
+      font-weight: 500;
+    }
+    
+    .question-card p {
+      margin: 0;
+      color: #6b7280;
+    }
+    
+    @media (prefers-color-scheme: dark) {
+      .question-card p {
+        color: #9ca3af;
+      }
+    }
+  </style>
+</head>
+<body>
+  <section class="questions" data-component="questions">
+    <h2>Questions</h2>
+    
+    <div class="questions-container">
+      <div class="question-card" data-variant="card">
+        <h3>What is Form trial?</h3>
+        <p>A small test project made with Foreman's New project form.</p>
+      </div>
+      
+      <div class="question-card" data-variant="card">
+        <h3>Who is it for?</h3>
+        <p>Didi, to check that Foreman's flows work end to end.</p>
+      </div>
+      
+      <div class="question-card" data-variant="card">
+        <h3>Is it a real product?</h3>
+        <p>No. It is a throwaway project and may be deleted at any time.</p>
+      </div>
+    </div>
+  </section>
+</body>
+</html>
