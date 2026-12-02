@@ -44,11 +44,11 @@ The three FAQ items are:
 - Styles: `Questions.css` from `components/questions/Questions.css` (create here)
 - Reuses existing typography from `components/example-button/ExampleButton.css` for font sizing consistency
 - Reuses existing spacing patterns from `components/example-button/ExampleButton.css` for consistent margins and gaps
-- Font family: system-ui, sans-serif (from CSS :root in components/how-it-works/HowItWorks.css)
-- Color scheme: native light/dark mode (from CSS prefers-color-scheme in components/how-it-works/HowItWorks.css)
-- Line height: 1.5 (from CSS :root in components/how-it-works/HowItWorks.css)
-- Spacing units: rem based measurements (margin: 2rem in CSS in components/how-it-works/HowItWorks.css)
-- Flexbox layout: flex-direction, justify-content, align-items properties (create here)
+- Font family: system-ui, sans-serif (from CSS :root in `gallery/gallery.css` and `index.html`)
+- Color scheme: native light/dark mode (from CSS color-scheme in `gallery/gallery.css` and `index.html`)
+- Line height: 1.5 (from CSS :root in `gallery/gallery.css`)
+- Spacing units: rem based measurements (margin: 2rem in CSS in `components/how-it-works/HowItWorks.css`)
+- Flexbox layout: flex-direction, justify-content, align-items properties (from `.steps` in `components/how-it-works/HowItWorks.css`)
 - Box shadow effects: box-shadow property (create here)
 - CSS variables for consistent theming: --color-primary, --color-secondary (create here)
 - Interactive states: hover, focus, active effects (create here)
