@@ -40,8 +40,8 @@ The three FAQ items are:
 
 ## Reused styles and components
 
-- Component: `HowItWorks` from `components/how-it-works/HowItWorks.tsx`
-- Styles: `HowItWorks.css` from `components/how-it-works/HowItWorks.css`
+- Component: `Questions` from `components/questions/Questions.tsx` (create here)
+- Styles: `Questions.css` from `components/questions/Questions.css` (create here)
 - Reuses existing typography from `components/example-button/ExampleButton.css` for font sizing consistency
 - Reuses existing spacing patterns from `components/example-button/ExampleButton.css` for consistent margins and gaps
 - Font family: system-ui, sans-serif (from CSS :root in components/how-it-works/HowItWorks.css)
