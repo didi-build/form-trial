@@ -48,10 +48,7 @@ The three FAQ items are:
 - Color scheme: native light/dark mode (from CSS prefers-color-scheme in components/how-it-works/HowItWorks.css)
 - Line height: 1.5 (from CSS :root in components/how-it-works/HowItWorks.css)
 - Spacing units: rem based measurements (margin: 2rem in CSS in components/how-it-works/HowItWorks.css)
-- Flexbox layout: flex-direction, justify-content, align-items properties (from CSS in components/how-it-works/HowItWorks.css)
-- Box shadow effects: box-shadow property (create here)
-- CSS variables for consistent theming: --color-primary, --color-secondary (create here)
-- Interactive states: hover, focus, active effects (create here)
+- No new visual language - follows existing heading and paragraph styles
 
 ## Technical notes
 
