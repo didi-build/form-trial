@@ -78,7 +78,7 @@ questions
 #### Reused Styles
 
 - Font family: system-ui, sans-serif (from CSS :root in components/questions/Questions.css)
-- Color scheme: native light/dark mode (from CSS color-scheme in components/questions/Questions.css)
+- Color scheme: native light/dark mode (from CSS prefers-color-scheme in components/questions/Questions.css)
 - Layout: CSS flexbox for component arrangement (from CSS display: flex in components/questions/Questions.css)
 - Card styling: box-shadow for elevation effects (from CSS box-shadow in components/questions/Questions.css)
 
