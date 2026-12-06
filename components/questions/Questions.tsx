@@ -47,5 +47,6 @@ export function Questions({
         ))}
       </div>
     </section>
+    // END: Questions section wording
   );
 }
