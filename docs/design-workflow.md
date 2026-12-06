@@ -30,3 +30,5 @@ Spec files live at `design/<area>/<feature>/spec.md` (see [component gallery](./
 - **(d)** This v2 flow (approved by Diadem Oct 25, 2026, 10:50 PM ET on [DIDI-848](https://linear.app/didi-build/issue/DIDI-848)) replaces the earlier Oct 22 rule on when the design ticket goes **Done**.
 
 Related: [component gallery](./component-gallery.md) directories, local dev, and CI's preview check. Decision record: [ADR 0004](./decisions/0004-component-gallery.md).
+
+When a design option is picked, only that option folder remains under `design/gallery/<feature>/options/`. For example, `design/gallery/questions/options/option2/` is the picked option for Questions, while unchosen options are removed to avoid confusion with lost files.
