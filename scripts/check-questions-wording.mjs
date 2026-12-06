@@ -12,7 +12,7 @@ const __dirname = path.dirname(__filename);
 const indexPath = process.env.INDEX_PATH || path.join(__dirname, "..", "index.html");
 const componentPath =
   process.env.COMPONENT_PATH ||
-  path.join(__dirname, "..", "src", "components", "questions", "Questions.tsx");
+  path.join(__dirname, "..", "components", "questions", "Questions.tsx");
 
 /**
  * Extract questions content from index.html
@@ -78,20 +78,40 @@ function extractFromComponent() {
   const section = content.substring(startIndex, endIndex + END_MARKER.length);
 
   // Extract the title (h2 content)
-  const titleMatch = section.match(/<h2[^>]*>([^<]+)<\/h2>/i);
-  const title = titleMatch ? titleMatch[1].trim() : "";
+  let title = "";
+  const titleMatch = section.match(/<h2[^>]*id="questions-title"[^>]*>([^<]+)<\/h2>/i);
+  if (titleMatch) {
+    title = titleMatch[1].trim();
+  } else {
+    // Fallback for simpler h2 match
+    const simpleTitleMatch = section.match(/<h2[^>]*>([^<]+)<\/h2>/i);
+    title = simpleTitleMatch ? simpleTitleMatch[1].trim() : "";
+  }
+
+  // For JSX, we need to get the actual title value from the props
+  if (title.includes("{title}")) {
+    const titlePropMatch = content.match(/title = "([^"]+)"/);
+    if (titlePropMatch) {
+      title = titlePropMatch[1];
+    }
+  }
 
   // Extract questions and answers
   const questions = [];
-  const questionMatches = section.matchAll(
-    /<h3[^>]*>([^<]+)<\/h3>\s*<p[^>]*>([^<]+)<\/p>/gi,
-  );
+  // Match the actual JSX structure with mapped questions
+  const questionObjects = section.match(/question: "([^"]+)",\s*answer: "([^"]+)"/g);
 
-  for (const match of questionMatches) {
-    questions.push({
-      question: match[1].trim(),
-      answer: match[2].trim(),
-    });
+  if (questionObjects) {
+    for (const obj of questionObjects) {
+      const questionMatch = obj.match(/question: "([^"]+)"/);
+      const answerMatch = obj.match(/answer: "([^"]+)"/);
+      if (questionMatch && answerMatch) {
+        questions.push({
+          question: questionMatch[1],
+          answer: answerMatch[1],
+        });
+      }
+    }
   }
 
   return {
