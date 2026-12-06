@@ -9,6 +9,7 @@ export interface QuestionsProps {
   }>;
 }
 
+// START: Questions section wording - wording also repeated in index.html
 export function Questions({
   title = "Questions",
   questions = [
@@ -46,5 +47,6 @@ export function Questions({
         ))}
       </div>
     </section>
+    // END: Questions section wording
   );
 }
