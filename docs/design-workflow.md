@@ -31,4 +31,4 @@ Spec files live at `design/<area>/<feature>/spec.md` (see [component gallery](./
 
 Related: [component gallery](./component-gallery.md) directories, local dev, and CI's preview check. Decision record: [ADR 0004](./decisions/0004-component-gallery.md).
 
-When a design option is picked, only that option folder remains under `design/gallery/<feature>/options/`. For example, `design/gallery/questions/options/option2/` is the picked option for Questions, while unchosen options are removed to avoid confusion with lost files.
+Since Foreman's ADR 0120, no option folder stays once a design is finished: the Designer moves what it keeps of the picked option into `components/` and `screens/`, and Foreman removes every option folder before the merge (its D-550). The two option pages kept from the earlier flow, for How it works and Questions, were removed with Foreman's slice 6c (its D-552); git history keeps them.
