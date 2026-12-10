@@ -20,5 +20,3 @@ design/<area>/<feature/>
 | gallery | Example button | [gallery/example-button/spec.md](gallery/example-button/spec.md) |
 | gallery | How it works   | [gallery/how-it-works/spec.md](gallery/how-it-works/spec.md)     |
 | gallery | Questions      | [gallery/questions/spec.md](gallery/questions/spec.md)           |
-
-Note: In the Questions gallery component, option2 is the deliberate end state with no notes.md file, as decided in Didi's pick (decision f4ffaf2d).
